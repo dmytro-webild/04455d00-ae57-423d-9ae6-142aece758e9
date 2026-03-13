@@ -58,27 +58,27 @@ export default function LandingPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=otfaff",              imageAlt: "Cortile C.R.E.P. sotto gli alberi"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0k16m9",              imageAlt: "Cazzuela piatto tradizionale"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0k16m9&_wi=1",              imageAlt: "Cazzuela piatto tradizionale"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by",              imageAlt: "Selezione di birre artigianali"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by&_wi=1",              imageAlt: "Selezione di birre artigianali"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yoo20b",              imageAlt: "Atmosfera serale al C.R.E.P."
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yoo20b&_wi=1",              imageAlt: "Atmosfera serale al C.R.E.P."
             }
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o",              imageAlt: "Tavoli all'aperto nel cortile"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o&_wi=1",              imageAlt: "Tavoli all'aperto nel cortile"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=p4kpfx",              imageAlt: "Griglia rustica con carni"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=p4kpfx&_wi=1",              imageAlt: "Griglia rustica con carni"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fvvwam",              imageAlt: "Piadine e panini freschi"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fvvwam&_wi=1",              imageAlt: "Piadine e panini freschi"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=noyjhe",              imageAlt: "Spazio per bambini"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=noyjhe&_wi=1",              imageAlt: "Spazio per bambini"
             }
           ]}
           carouselPosition="right"
@@ -95,7 +95,7 @@ export default function LandingPage() {
             { value: "200+", title: "Clienti Soddisfatti" },
             { value: "4.5★", title: "Rating Google" }
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o&_wi=2"
           imageAlt="Cortile tranquillo del C.R.E.P."
           useInvertedBackground={false}
           mediaAnimation="slide-up"
@@ -108,15 +108,15 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              tag: "Piatto Forte",              title: "Cazzueula",              subtitle: "La regina della tavola",              description: "Il piatto più amato dai nostri clienti. Una combinazione perfetta di carni tenere, brodo ricco e sapori che si intrecciano. Un capolavoro della cucina rustica lombarda che scalda il cuore.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0k16m9",              imageAlt: "Cazzueula piatto tradizionale"
+              tag: "Piatto Forte",              title: "Cazzueula",              subtitle: "La regina della tavola",              description: "Il piatto più amato dai nostri clienti. Una combinazione perfetta di carni tenere, brodo ricco e sapori che si intrecciano. Un capolavoro della cucina rustica lombarda che scalda il cuore.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0k16m9&_wi=2",              imageAlt: "Cazzueula piatto tradizionale"
             },
             {
               id: 2,
-              tag: "Alla Griglia",              title: "Griglia Rustica",              subtitle: "Carni e salamelle da leccarsi le dita",              description: "Selezione di carni pregiate e salamelle artigianali grigliate al momento. Ogni boccone esplode di sapore autentico. Perfetto per chi ama il gusto genuino della tradizione.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=p4kpfx",              imageAlt: "Griglia con carni e salamelle"
+              tag: "Alla Griglia",              title: "Griglia Rustica",              subtitle: "Carni e salamelle da leccarsi le dita",              description: "Selezione di carni pregiate e salamelle artigianali grigliate al momento. Ogni boccone esplode di sapore autentico. Perfetto per chi ama il gusto genuino della tradizione.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=p4kpfx&_wi=2",              imageAlt: "Griglia con carni e salamelle"
             },
             {
               id: 3,
-              tag: "Veloce & Gustoso",              title: "Piadine e Panini",              subtitle: "Perfetti per pranzo o aperitivo",              description: "Piadine fatte in casa ripiene con ingredienti freschi e panini irresistibili. Ideali per un pranzo veloce senza compromessi sul gusto, o per un aperitivo conviviale.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fvvwam",              imageAlt: "Piadine e panini freschi"
+              tag: "Veloce & Gustoso",              title: "Piadine e Panini",              subtitle: "Perfetti per pranzo o aperitivo",              description: "Piadine fatte in casa ripiene con ingredienti freschi e panini irresistibili. Ideali per un pranzo veloce senza compromessi sul gusto, o per un aperitivo conviviale.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fvvwam&_wi=2",              imageAlt: "Piadine e panini freschi"
             },
             {
               id: 4,
@@ -137,15 +137,15 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              tag: "Artigianali",              title: "Birre Selezionate",              subtitle: "Alla spina e in bottiglia",              description: "Una selezione di birre artigianali provenienti da piccoli birrifici che condividono la nostra passione per la qualità. Dalle chiare leggere alle scure complesse, c'è sempre qualcosa che sorprenderà il vostro palato.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by",              imageAlt: "Birre artigianali selezionate"
+              tag: "Artigianali",              title: "Birre Selezionate",              subtitle: "Alla spina e in bottiglia",              description: "Una selezione di birre artigianali provenienti da piccoli birrifici che condividono la nostra passione per la qualità. Dalle chiare leggere alle scure complesse, c'è sempre qualcosa che sorprenderà il vostro palato.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by&_wi=2",              imageAlt: "Birre artigianali selezionate"
             },
             {
               id: 2,
-              tag: "Cantina",              title: "Vini di Qualità",              subtitle: "Scelta con passione",              description: "La nostra cantina propone una collezione curata di vini italiani che accompagnano perfettamente i nostri piatti. Dalle zone vinicole più nobili, selezionati per offrire il miglior abbinamento con la cucina rustica.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by",              imageAlt: "Selezione di vini italiani"
+              tag: "Cantina",              title: "Vini di Qualità",              subtitle: "Scelta con passione",              description: "La nostra cantina propone una collezione curata di vini italiani che accompagnano perfettamente i nostri piatti. Dalle zone vinicole più nobili, selezionati per offrire il miglior abbinamento con la cucina rustica.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=mea3by&_wi=3",              imageAlt: "Selezione di vini italiani"
             },
             {
               id: 3,
-              tag: "Happy Hour",              title: "Aperitivo Conviviale",              subtitle: "Il momento perfetto per brindare",              description: "Momenti speciali all'aperitivo con amici e colleghi. I nostri bartender vi sorprenderanno con cocktail classici e creazioni originali, sempre accompagnati da stuzzichini appetitosi.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yoo20b",              imageAlt: "Aperitivo al tramonto"
+              tag: "Happy Hour",              title: "Aperitivo Conviviale",              subtitle: "Il momento perfetto per brindare",              description: "Momenti speciali all'aperitivo con amici e colleghi. I nostri bartender vi sorprenderanno con cocktail classici e creazioni originali, sempre accompagnati da stuzzichini appetitosi.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yoo20b&_wi=2",              imageAlt: "Aperitivo al tramonto"
             }
           ]}
           title="Birre & Vini"
@@ -167,7 +167,7 @@ export default function LandingPage() {
             { value: "100+", title: "Coperti all'Aperto" },
             { value: "18°C", title: "Temperature Media" }
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=682i4o&_wi=3"
           imageAlt="Cortile tranquillo con alberi e tavoli"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
@@ -202,7 +202,7 @@ export default function LandingPage() {
             { value: "∞", title: "Sorrisi" },
             { value: "100%", title: "Genitori Felici" }
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=noyjhe"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=noyjhe&_wi=2"
           imageAlt="Spazio giochi bambini"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
